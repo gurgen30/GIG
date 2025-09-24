@@ -1,0 +1,58 @@
+body{
+    background-color:black;
+}
+
+.box{
+    height: 90%;
+    width: 100%;
+    background-color: yellow;
+    position: absolute; 
+    top: 10%;
+    left: 0%;
+}
+
+.box1{
+    width: 222px;
+    height: 222px;
+    position: absolute;
+    top: 15%;
+    left: 5%;
+}
+
+.box2{
+    height: 222px;
+    width: 222px;
+    position: absolute;
+    top: 15%;
+    left: 5%;
+}
+
+.box3{
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: 1%;
+    left: 2%;
+}
+
+.box4{
+    height: 222px;
+    width: 222px;
+    position: absolute;
+    top: 15%;
+    left: 55%;
+}
+
+.logo{
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: 1%;
+    left: 1%;
+}
+.h1{
+    color:yellow;
+    position: absolute;
+    top: -1%;
+    left: 20%;
+}
